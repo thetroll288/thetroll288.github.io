@@ -1,179 +1,275 @@
 {
-  "episodeId": "2026-12-07-sunday-night",
-  "nightLabel": "Sunday Night, December 6, 2026 \u2014 Test Show",
-  "airStart": "2026-12-07T00:00:00-05:00",
-  "airLabel": "Mon Dec 7, 12:00\u20133:00 AM ET",
-  "status": "live",
-  "updatedAt": "2026-12-06T23:54:28.736914-05:00",
-  "note": "Live tonight \u2014 Sunday Night, December 6, 2026 \u2014 Test Show.",
+  "episodeId": "2026-12-08-monday-night",
+  "nightLabel": "Monday Night, December 7, 2026",
+  "airStart": "2026-12-08T00:00:00-05:00",
+  "airLabel": "Tue Dec 8, 12:00\u20133:00 AM ET",
+  "status": "complete",
+  "updatedAt": "2026-12-08T01:38:18.618735-05:00",
+  "note": "Replay \u2014 Monday Night, December 7, 2026. The complete three-hour show.",
   "segments": [
     {
       "seq": 1,
       "title": "Cold Open",
       "kind": "cold_open",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg01.mp3",
-      "durationSec": 80.48,
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg01.mp3",
+      "durationSec": 81.08,
       "plannedStartMin": 0.0
     },
     {
       "seq": 2,
       "title": "Monologue \u2014 State News",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg02.mp3",
-      "durationSec": 324.1,
-      "plannedStartMin": 1.341
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg02.mp3",
+      "durationSec": 300.33,
+      "plannedStartMin": 1.351
     },
     {
       "seq": 3,
       "title": "Monologue \u2014 National News",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg03.mp3",
-      "durationSec": 349.93,
-      "plannedStartMin": 6.743
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg03.mp3",
+      "durationSec": 337.18,
+      "plannedStartMin": 6.357
     },
     {
       "seq": 4,
       "title": "Monologue \u2014 Around The World",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg04.mp3",
-      "durationSec": 370.39,
-      "plannedStartMin": 12.575
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg04.mp3",
+      "durationSec": 351.89,
+      "plannedStartMin": 11.976
     },
     {
       "seq": 5,
-      "title": "Callers \u2014 Ellsworth And Zephyrine",
+      "title": "Callers \u2014 Dax And Aamira",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg05.mp3",
-      "durationSec": 291.24,
-      "plannedStartMin": 18.748
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg05.mp3",
+      "durationSec": 289.28,
+      "plannedStartMin": 17.841
     },
     {
       "seq": 6,
-      "title": "Callers \u2014 Winthrop And Eleanora",
+      "title": "Callers \u2014 Abena And Holt",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg06.mp3",
-      "durationSec": 276.62,
-      "plannedStartMin": 23.602
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg06.mp3",
+      "durationSec": 281.66,
+      "plannedStartMin": 22.663
     },
     {
       "seq": 7,
       "title": "Mid-Hour Reset \u2014 Dudley",
       "kind": "reset",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg07.mp3",
-      "durationSec": 135.43,
-      "plannedStartMin": 28.213
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg07.mp3",
+      "durationSec": 136.33,
+      "plannedStartMin": 27.357
     },
     {
       "seq": 8,
-      "title": "Callers \u2014 Florentina And Prescott",
+      "title": "Callers \u2014 Ledger And Adara",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg08.mp3",
-      "durationSec": 279.21,
-      "plannedStartMin": 30.47
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg08.mp3",
+      "durationSec": 305.02,
+      "plannedStartMin": 29.629
     },
     {
       "seq": 9,
-      "title": "Callers \u2014 Fenwick And Magnolia",
+      "title": "Callers \u2014 Adia And Macklin",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06-part2/seg09.mp3",
-      "durationSec": 296.6,
-      "plannedStartMin": 35.123
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg09.mp3",
+      "durationSec": 310.7,
+      "plannedStartMin": 34.713
     },
     {
       "seq": 10,
-      "title": "Callers \u2014 Quintina And Gulliver",
+      "title": "Callers \u2014 Pace And Adina",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06-part2/seg10.mp3",
-      "durationSec": 313.37,
-      "plannedStartMin": 40.066
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg10.mp3",
+      "durationSec": 318.95,
+      "plannedStartMin": 39.891
     },
     {
       "seq": 11,
-      "title": "Callers \u2014 Hartwell And Sybilla",
+      "title": "Callers \u2014 Aditi And Quade",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg11.mp3",
-      "durationSec": 301.57,
-      "plannedStartMin": 45.289
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg11.mp3",
+      "durationSec": 303.3,
+      "plannedStartMin": 45.207
     },
     {
       "seq": 12,
-      "title": "Callers \u2014 Pemberton And Zenaida",
+      "title": "Callers \u2014 Slade And Adjoa",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg12.mp3",
-      "durationSec": 304.39,
-      "plannedStartMin": 50.316
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07-part2/seg12.mp3",
+      "durationSec": 296.83,
+      "plannedStartMin": 50.262
     },
     {
       "seq": 13,
       "title": "1 AM Reset \u2014 Dudley",
       "kind": "reset",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg13.mp3",
-      "durationSec": 76.1,
-      "plannedStartMin": 55.389
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg13.mp3",
+      "durationSec": 73.24,
+      "plannedStartMin": 55.209
     },
     {
       "seq": 14,
-      "title": "Callers \u2014 Adalberta And Rutherford",
+      "title": "Callers \u2014 Adora And Truett",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg14.mp3",
-      "durationSec": 305.74,
-      "plannedStartMin": 56.657
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg14.mp3",
+      "durationSec": 313.17,
+      "plannedStartMin": 56.43
     },
     {
       "seq": 15,
-      "title": "Callers \u2014 Sinclair And Bernadetta",
+      "title": "Callers \u2014 Yorke And Afia",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg15.mp3",
-      "durationSec": 321.5,
-      "plannedStartMin": 61.753
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg15.mp3",
+      "durationSec": 289.99,
+      "plannedStartMin": 61.649
     },
     {
       "seq": 16,
-      "title": "Callers \u2014 Crescentia And Wellington",
+      "title": "Callers \u2014 Afua And Cannon",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg16.mp3",
-      "durationSec": 297.13,
-      "plannedStartMin": 67.111
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg16.mp3",
+      "durationSec": 305.93,
+      "plannedStartMin": 66.483
     },
     {
       "seq": 17,
-      "title": "Callers \u2014 Yardley And Eusebia",
+      "title": "Callers \u2014 Iverson And Agnessa",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg17.mp3",
-      "durationSec": 304.43,
-      "plannedStartMin": 72.063
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg17.mp3",
+      "durationSec": 283.67,
+      "plannedStartMin": 71.581
     },
     {
       "seq": 18,
-      "title": "Callers \u2014 Bartolomeo And Faustina",
+      "title": "Callers \u2014 Aideen And Oakley",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg18.mp3",
-      "durationSec": 306.3,
-      "plannedStartMin": 77.137
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg18.mp3",
+      "durationSec": 289.52,
+      "plannedStartMin": 76.309
     },
     {
       "seq": 19,
-      "title": "Callers \u2014 Cipriano And Griselda",
+      "title": "Callers \u2014 Ryland And Ailis",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06-part2/seg19.mp3",
-      "durationSec": 293.37,
-      "plannedStartMin": 82.242
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg19.mp3",
+      "durationSec": 290.5,
+      "plannedStartMin": 81.134
     },
     {
       "seq": 20,
-      "title": "Callers \u2014 Faustino And Inocencia",
+      "title": "Callers \u2014 Ailsa And Afton",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06/seg21.mp3",
-      "durationSec": 318.1,
-      "plannedStartMin": 87.132
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg20.mp3",
+      "durationSec": 291.22,
+      "plannedStartMin": 85.976
     },
     {
       "seq": 21,
-      "title": "Callers \u2014 Geronimo And Laurencia",
+      "title": "Callers \u2014 Agustin And Aina",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-sunday-night-2026-12-06-part2/seg22.mp3",
-      "durationSec": 283.19,
-      "plannedStartMin": 92.433
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg21.mp3",
+      "durationSec": 298.87,
+      "plannedStartMin": 90.83
+    },
+    {
+      "seq": 22,
+      "title": "Callers \u2014 Ainara And Ahmad",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg22.mp3",
+      "durationSec": 289.19,
+      "plannedStartMin": 95.811
+    },
+    {
+      "seq": 23,
+      "title": "Callers \u2014 Akeem And Aislinn",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg23.mp3",
+      "durationSec": 292.45,
+      "plannedStartMin": 100.631
+    },
+    {
+      "seq": 24,
+      "title": "Callers \u2014 Aitana And Albertus",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg24.mp3",
+      "durationSec": 285.87,
+      "plannedStartMin": 105.505
+    },
+    {
+      "seq": 25,
+      "title": "Callers \u2014 Amari And Akua",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg25.mp3",
+      "durationSec": 394.16,
+      "plannedStartMin": 110.269
+    },
+    {
+      "seq": 26,
+      "title": "2 AM Reset \u2014 Dudley",
+      "kind": "reset",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg26.mp3",
+      "durationSec": 93.34,
+      "plannedStartMin": 116.839
+    },
+    {
+      "seq": 27,
+      "title": "Callers \u2014 Amandine And Amelio",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg27.mp3",
+      "durationSec": 528.82,
+      "plannedStartMin": 118.394
+    },
+    {
+      "seq": 28,
+      "title": "Callers \u2014 Anibal And Apolline",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg28.mp3",
+      "durationSec": 532.43,
+      "plannedStartMin": 127.208
+    },
+    {
+      "seq": 29,
+      "title": "Callers \u2014 Arcadia And Antonius",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg29.mp3",
+      "durationSec": 498.39,
+      "plannedStartMin": 136.082
+    },
+    {
+      "seq": 30,
+      "title": "Callers \u2014 Argelio And Araminta",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg30.mp3",
+      "durationSec": 506.08,
+      "plannedStartMin": 144.388
+    },
+    {
+      "seq": 31,
+      "title": "Callers \u2014 Ardelia And Aris",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg31.mp3",
+      "durationSec": 721.56,
+      "plannedStartMin": 152.823
+    },
+    {
+      "seq": 32,
+      "title": "Radio Graffiti",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg32.mp3",
+      "durationSec": 180.68,
+      "plannedStartMin": 164.849
+    },
+    {
+      "seq": 33,
+      "title": "Radio Graffiti And Close",
+      "kind": "close",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-07/seg33.mp3",
+      "durationSec": 728.3,
+      "plannedStartMin": 167.86
     }
   ]
 }
