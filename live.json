@@ -1,291 +1,291 @@
 {
-  "episodeId": "2026-12-19-friday-night",
-  "nightLabel": "Friday night, December 18, 2026",
-  "airStart": "2026-12-19T00:00:00-05:00",
-  "airLabel": "Sat Dec 19, 12:00\u20133:00 AM ET",
+  "episodeId": "2026-12-29-monday-night",
+  "nightLabel": "Monday night, December 28, 2026",
+  "airStart": "2026-12-29T00:00:00-05:00",
+  "airLabel": "Tue Dec 29, 12:00\u20133:00 AM ET",
   "status": "complete",
-  "updatedAt": "2026-12-19T01:40:32.823273-05:00",
-  "note": "Friday night, December 18, 2026 \u2014 complete. Replay available.",
+  "updatedAt": "2026-12-29T04:30:46.779207-05:00",
+  "note": "Monday night with Dudley \u2014 full replay from DeLand, Florida.",
   "segments": [
     {
       "seq": 1,
       "title": "Cold Open",
       "kind": "cold_open",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg01.mp3",
-      "durationSec": 70.69,
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg01.mp3",
+      "durationSec": 62.39,
       "plannedStartMin": 0.0
     },
     {
       "seq": 2,
       "title": "Monologue \u2014 State News",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg02.mp3",
-      "durationSec": 270.03,
-      "plannedStartMin": 1.178
+      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-25/mon1228-seg02.mp3",
+      "durationSec": 264.4,
+      "plannedStartMin": 1.04
     },
     {
       "seq": 3,
       "title": "Monologue \u2014 National News",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg03.mp3",
-      "durationSec": 277.53,
-      "plannedStartMin": 5.679
+      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-25/mon1228-seg03.mp3",
+      "durationSec": 270.16,
+      "plannedStartMin": 5.446
     },
     {
       "seq": 4,
-      "title": "Monologue \u2014 Around The World",
+      "title": "Monologue \u2014 Around The World And Sports",
       "kind": "monologue",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg04.mp3",
-      "durationSec": 282.39,
-      "plannedStartMin": 10.304
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg04.mp3",
+      "durationSec": 378.41,
+      "plannedStartMin": 9.949
     },
     {
       "seq": 5,
-      "title": "Callers \u2014 Bodil And Eirik",
+      "title": "Callers \u2014 Naira And Suren",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg05.mp3",
-      "durationSec": 336.75,
-      "plannedStartMin": 15.011
+      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-25/mon1228-seg05.mp3",
+      "durationSec": 299.8,
+      "plannedStartMin": 16.256
     },
     {
       "seq": 6,
-      "title": "Callers \u2014 Hermelinda And Desiderio",
+      "title": "Callers \u2014 Vardan And Varsenik",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg06.mp3",
-      "durationSec": 332.83,
-      "plannedStartMin": 20.623
+      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-25/mon1228-seg06.mp3",
+      "durationSec": 284.08,
+      "plannedStartMin": 21.253
     },
     {
       "seq": 7,
       "title": "Mid-Hour Reset \u2014 Dudley",
       "kind": "reset",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg07.mp3",
-      "durationSec": 44.41,
-      "plannedStartMin": 26.17
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg07.mp3",
+      "durationSec": 32.49,
+      "plannedStartMin": 25.987
     },
     {
       "seq": 8,
-      "title": "Callers \u2014 Fotini And Christos",
+      "title": "Callers \u2014 Eka And Renato",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg08.mp3",
-      "durationSec": 315.2,
-      "plannedStartMin": 26.91
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg08.mp3",
+      "durationSec": 259.63,
+      "plannedStartMin": 26.529
     },
     {
       "seq": 9,
-      "title": "Callers \u2014 Ernestina And Aleksander",
+      "title": "Callers \u2014 Edgardo And Marites",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg09.mp3",
-      "durationSec": 340.97,
-      "plannedStartMin": 32.164
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg09.mp3",
+      "durationSec": 259.39,
+      "plannedStartMin": 30.856
     },
     {
       "seq": 10,
-      "title": "Callers \u2014 Irena And Tauno",
+      "title": "Callers \u2014 Rowena And Danilo",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg10.mp3",
-      "durationSec": 324.94,
-      "plannedStartMin": 37.847
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg10.mp3",
+      "durationSec": 229.32,
+      "plannedStartMin": 35.179
     },
     {
       "seq": 11,
-      "title": "Callers \u2014 Kaarina And Knut",
+      "title": "Callers \u2014 Virgilio And Analyn",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg11.mp3",
-      "durationSec": 326.48,
-      "plannedStartMin": 43.262
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg11.mp3",
+      "durationSec": 354.52,
+      "plannedStartMin": 39.001
     },
     {
       "seq": 12,
-      "title": "Callers \u2014 Marit And Florencio",
+      "title": "Callers \u2014 Maricel And Tuan",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg12.mp3",
-      "durationSec": 320.98,
-      "plannedStartMin": 48.704
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg12.mp3",
+      "durationSec": 314.83,
+      "plannedStartMin": 44.91
     },
     {
       "seq": 13,
-      "title": "Callers \u2014 Nereida And Dimitrios",
+      "title": "Callers \u2014 Hung And Lorna",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg13.mp3",
-      "durationSec": 315.95,
-      "plannedStartMin": 54.053
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg13.mp3",
+      "durationSec": 373.55,
+      "plannedStartMin": 50.157
     },
     {
       "seq": 14,
       "title": "1 AM Reset \u2014 Dudley",
       "kind": "reset",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg14.mp3",
-      "durationSec": 62.53,
-      "plannedStartMin": 59.319
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg14.mp3",
+      "durationSec": 142.09,
+      "plannedStartMin": 56.383
     },
     {
       "seq": 15,
-      "title": "Callers \u2014 Ioanna And Kazimierz",
+      "title": "Callers \u2014 Divina And Quang",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg15.mp3",
-      "durationSec": 316.12,
-      "plannedStartMin": 60.361
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg15.mp3",
+      "durationSec": 387.59,
+      "plannedStartMin": 58.751
     },
     {
       "seq": 16,
-      "title": "Callers \u2014 Paulina And Sakari",
+      "title": "Callers \u2014 Hai And Teresita",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg16.mp3",
-      "durationSec": 327.91,
-      "plannedStartMin": 65.63
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg16.mp3",
+      "durationSec": 401.41,
+      "plannedStartMin": 65.211
     },
     {
       "seq": 17,
-      "title": "Callers \u2014 Rauha And Magne",
+      "title": "Callers \u2014 Corazon And Nam",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg17.mp3",
-      "durationSec": 336.13,
-      "plannedStartMin": 71.095
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg17.mp3",
+      "durationSec": 384.22,
+      "plannedStartMin": 71.901
     },
     {
       "seq": 18,
-      "title": "Callers \u2014 Torunn And Gumersindo",
+      "title": "Callers \u2014 Duc And Thao",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-11-part2/friday1218-seg18.mp3",
-      "durationSec": 320.62,
-      "plannedStartMin": 76.697
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg18.mp3",
+      "durationSec": 363.44,
+      "plannedStartMin": 78.305
     },
     {
       "seq": 19,
-      "title": "Callers \u2014 Sebastiana And Evangelos",
+      "title": "Callers \u2014 Huong And Thang",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg19.mp3",
-      "durationSec": 303.43,
-      "plannedStartMin": 82.041
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg19.mp3",
+      "durationSec": 354.19,
+      "plannedStartMin": 84.362
     },
     {
       "seq": 20,
-      "title": "Callers \u2014 Kalliopi And Ryszard",
+      "title": "Callers \u2014 Phong And Trang",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg20.mp3",
-      "durationSec": 335.97,
-      "plannedStartMin": 87.098
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg20.mp3",
+      "durationSec": 371.02,
+      "plannedStartMin": 90.265
     },
     {
       "seq": 21,
-      "title": "Callers \u2014 Nikolina And Niilo",
+      "title": "Callers \u2014 Phuong And Prasert",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg21.mp3",
-      "durationSec": 338.25,
-      "plannedStartMin": 92.698
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg21.mp3",
+      "durationSec": 360.0,
+      "plannedStartMin": 96.449
     },
     {
       "seq": 22,
-      "title": "Callers \u2014 Onerva And Sigurd",
+      "title": "Callers \u2014 Chai And Lan",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg22.mp3",
-      "durationSec": 323.49,
-      "plannedStartMin": 98.335
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg22.mp3",
+      "durationSec": 356.41,
+      "plannedStartMin": 102.449
     },
     {
       "seq": 23,
-      "title": "Callers \u2014 Vigdis And Jeronimo",
+      "title": "Callers \u2014 Yen And Krit",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg23.mp3",
-      "durationSec": 330.53,
-      "plannedStartMin": 103.727
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg23.mp3",
+      "durationSec": 345.31,
+      "plannedStartMin": 108.389
     },
     {
       "seq": 24,
-      "title": "Callers \u2014 Gregoria And Fotis",
+      "title": "Callers \u2014 Niran And Nga",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg24.mp3",
-      "durationSec": 326.54,
-      "plannedStartMin": 109.236
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg24.mp3",
+      "durationSec": 341.23,
+      "plannedStartMin": 114.144
     },
     {
       "seq": 25,
-      "title": "Callers \u2014 Lemonia And Wieslaw",
+      "title": "Callers \u2014 Quynh And Sakda",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg25.mp3",
-      "durationSec": 326.85,
-      "plannedStartMin": 114.678
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg25.mp3",
+      "durationSec": 313.87,
+      "plannedStartMin": 119.832
     },
     {
       "seq": 26,
       "title": "2 AM Reset \u2014 Dudley",
       "kind": "reset",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg26.mp3",
-      "durationSec": 56.29,
-      "plannedStartMin": 120.125
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg26.mp3",
+      "durationSec": 98.13,
+      "plannedStartMin": 125.063
     },
     {
       "seq": 27,
-      "title": "Callers \u2014 Urszula And Ahti",
+      "title": "Callers \u2014 Thanom And Siriporn",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg27.mp3",
-      "durationSec": 419.34,
-      "plannedStartMin": 121.064
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg27.mp3",
+      "durationSec": 470.44,
+      "plannedStartMin": 126.698
     },
     {
       "seq": 28,
-      "title": "Callers \u2014 Sanelma And Vidar",
+      "title": "Callers \u2014 Nattaya And Budi",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg28.mp3",
-      "durationSec": 436.76,
-      "plannedStartMin": 128.053
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg28.mp3",
+      "durationSec": 393.07,
+      "plannedStartMin": 134.539
     },
     {
       "seq": 29,
-      "title": "Callers \u2014 Aslaug And Meliton",
+      "title": "Callers \u2014 Agus And Porntip",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg29.mp3",
-      "durationSec": 418.22,
-      "plannedStartMin": 135.332
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg29.mp3",
+      "durationSec": 371.69,
+      "plannedStartMin": 141.09
     },
     {
       "seq": 30,
-      "title": "Callers \u2014 Domitila And Georgios",
+      "title": "Callers \u2014 Supaporn And Joko",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg30.mp3",
-      "durationSec": 416.31,
-      "plannedStartMin": 142.302
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg30.mp3",
+      "durationSec": 354.34,
+      "plannedStartMin": 147.285
     },
     {
       "seq": 31,
-      "title": "Last Call \u2014 Varvara",
-      "kind": "last_call",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg31.mp3",
-      "durationSec": 381.06,
-      "plannedStartMin": 149.241
+      "title": "Last Call \u2014 Wanida",
+      "kind": "callers",
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg31.mp3",
+      "durationSec": 311.44,
+      "plannedStartMin": 153.191
     },
     {
       "seq": 32,
       "title": "Radio Graffiti",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg32.mp3",
-      "durationSec": 490.82,
-      "plannedStartMin": 155.592
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg32.mp3",
+      "durationSec": 434.84,
+      "plannedStartMin": 158.381
     },
     {
       "seq": 33,
       "title": "Radio Graffiti",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg33.mp3",
-      "durationSec": 477.15,
-      "plannedStartMin": 163.772
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg33.mp3",
+      "durationSec": 435.62,
+      "plannedStartMin": 165.629
     },
     {
       "seq": 34,
       "title": "Radio Graffiti",
       "kind": "callers",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg34.mp3",
-      "durationSec": 456.64,
-      "plannedStartMin": 171.724
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg34.mp3",
+      "durationSec": 409.17,
+      "plannedStartMin": 172.889
     },
     {
       "seq": 35,
       "title": "Close \u2014 Dudley",
       "kind": "close",
-      "audioUrl": "https://archive.org/download/america-after-dark-friday-night-2026-12-18/friday1218-seg35.mp3",
-      "durationSec": 38.89,
-      "plannedStartMin": 179.335
+      "audioUrl": "https://archive.org/download/america-after-dark-monday-night-2026-12-28/mon1228-seg35.mp3",
+      "durationSec": 17.49,
+      "plannedStartMin": 179.708
     }
   ]
 }
